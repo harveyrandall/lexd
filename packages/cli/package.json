@@ -28,7 +28,7 @@
     "@lexd/stdlib-standard": "workspace:*",
     "chokidar": "^4.0.3",
     "commander": "^13.1.0",
-    "glob": "^11.0.2"
+    "glob": "^14.0.6"
   },
   "devDependencies": {
     "@types/node": "^22.15.21",
